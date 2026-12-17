@@ -18,7 +18,7 @@ Thank you for your interest in contributing to Memvid! We welcome contributions 
 4. **Install development dependencies**:
    ```bash
    pip install -e ".[dev]"
-   pip install PyPDF2  # For PDF support
+   pip install pypdf  # For PDF support
    ```
 
 ## 🔧 Development Workflow

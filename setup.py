@@ -31,13 +31,13 @@ setup(
         "qrcode[pil]>=7.3",
         "opencv-python>=4.5.0",
         "opencv-contrib-python>=4.5.0",  # Includes QR decoder
-        "sentence-transformers>=2.2.0",
+        "sentence-transformers>=5.6.1",
         "numpy>=1.21.0,<2.0.0",
         "tqdm>=4.50.0",
         "faiss-cpu>=1.7.0",
-        "Pillow>=9.0.0",
-        "python-dotenv>=0.19.0",
-        "PyPDF2>=3.0.0",
+        "Pillow>=13.0.0",
+        "python-dotenv>=1.2.2",
+        "pypdf>=7.4.0",
     ],
     extras_require={
         "dev": [

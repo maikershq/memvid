@@ -60,7 +60,7 @@ pip install memvid
 
 ### For PDF Support
 ```bash
-pip install memvid PyPDF2
+pip install memvid pypdf
 ```
 
 ### Recommended Setup (Virtual Environment)
@@ -82,7 +82,7 @@ venv\Scripts\activate
 pip install memvid
 
 # For PDF support:
-pip install PyPDF2
+pip install pypdf
 ```
 
 ## 🎯 Quick Start
@@ -181,7 +181,7 @@ python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 
 # 2. Install dependencies
-pip install memvid PyPDF2
+pip install memvid pypdf
 
 # 3. Create book_chat.py
 cat > book_chat.py << 'EOF'
@@ -249,9 +249,9 @@ which python  # Should show your virtual environment path
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 ```
 
-**ImportError: PyPDF2 is required for PDF support**
+**ImportError: pypdf is required for PDF support**
 ```bash
-pip install PyPDF2
+pip install pypdf
 ```
 
 **LLM API Key Issues**
@@ -333,7 +333,7 @@ Built with ❤️ using:
 - [OpenCV](https://opencv.org/) - Computer vision and video processing
 - [qrcode](https://github.com/lincolnloop/python-qrcode) - QR code generation
 - [FAISS](https://github.com/facebookresearch/faiss) - Efficient similarity search
-- [PyPDF2](https://github.com/py-pdf/pypdf) - PDF text extraction
+- [pypdf](https://github.com/py-pdf/pypdf) - PDF text extraction
 
 Special thanks to all contributors who help make Memvid better!
 
